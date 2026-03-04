@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savings.club | Patrimônio em Dólar para Brasileiros nos EUA</title>
+  <meta name="description" content="Plano estruturado de formação de patrimônio em dólar, com segurança nos EUA e sem juros abusivos. Para brasileiros que vivem nos Estados Unidos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        savings.cl<span class="logo-dot">●</span>b
+      </a>
+      <ul class="nav-links">
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#simulador" class="btn btn-primary nav-cta">Começar Agora</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#simulador" class="btn btn-primary">Começar Agora</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">🇺🇸 Exclusivo para brasileiros nos EUA</div>
+        <h1 class="hero-title">
+          Construa patrimônio<br />
+          <span class="highlight">em dólar</span>, com segurança<br />
+          nos Estados Unidos.
+        </h1>
+        <p class="hero-subtitle">
+          Planejamento patrimonial inteligente para quem já vive nos EUA.<br />
+          Sem juros abusivos. Sem depender de crédito. <strong>100% em dólar.</strong>
+        </p>
+        <div class="hero-badges">
+          <span class="badge-item">✓ 0% APR</span>
+          <span class="badge-item">✓ Sem entrada</span>
+          <span class="badge-item">✓ Sem SSN obrigatório</span>
+          <span class="badge-item">✓ Sem análise de crédito</span>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#simulador" class="btn btn-primary btn-lg">Simular meu plano</a>
+          <a href="#como-funciona" class="btn btn-outline btn-lg">Como funciona →</a>
+        </div>
+      </div>
+
+      <div class="hero-card" id="simulador">
+        <div class="card-header">
+          <h3>Simule seu plano patrimonial</h3>
+          <p>Descubra quanto você paga por mês</p>
+        </div>
+        <div class="card-tabs">
+          <button class="tab-btn active" data-tab="auto">🚗 Automóvel</button>
+          <button class="tab-btn" data-tab="mortgage">🏠 Imóvel</button>
+        </div>
+        <div class="card-body">
+          <div class="form-group">
+            <label>Seu e-mail</label>
+            <input type="email" id="emailInput" placeholder="seu@email.com" />
+          </div>
+          <div class="form-group">
+            <label>Valor desejado (USD)</label>
+            <input type="text" id="valueInput" value="$25,000.00" />
+          </div>
+          <div class="calc-result">
+            <span class="calc-label">A partir de</span>
+            <div class="calc-price">
+              <span class="currency">$</span>
+              <span class="amount" id="calcAmount">338.54</span>
+              <span class="period">/mês</span>
+            </div>
+            <p class="calc-note">No modo Half Payment você paga ainda menos</p>
+          </div>
+          <button class="btn btn-primary btn-full" onclick="handleSubmit()">
+            Quero começar agora
+          </button>
+          <p class="card-disclaimer">Sem compromisso · Sem taxa de adesão · Grátis para simular</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-press">
+      <div class="container">
+        <p class="press-label">Destaque em mais de <strong>400 portais de notícias</strong></p>
+        <div class="press-logos">
+          <span>azcentral</span>
+          <span>Benzinga</span>
+          <span>Digital Journal</span>
+          <span>AP News</span>
+          <span>Yahoo Finance</span>
+          <span>MarketWatch</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PSICOLOGIA DO IMIGRANTE ========== -->
+  <section class="immigrant-section">
+    <div class="container">
+      <div class="immigrant-inner">
+        <div class="immigrant-text">
+          <div class="section-tag">Para quem já vive nos EUA</div>
+          <h2>Você já construiu sua vida aqui.<br /><span class="highlight">Seu patrimônio também precisa estar aqui.</span></h2>
+          <p>
+            Brasileiros que vivem nos Estados Unidos entendem que o futuro está sendo construído em solo americano. 
+            Faz todo sentido que seu planejamento financeiro também esteja ancorado aqui — em dólar, com estrutura 
+            jurídica americana e sem depender do sistema financeiro brasileiro.
+          </p>
+          <p>
+            A Savings.club oferece um plano estruturado de formação de patrimônio que respeita onde você vive, 
+            onde você trabalha e onde você quer crescer.
+          </p>
+        </div>
+        <div class="immigrant-cards">
+          <div class="mindset-card">
+            <div class="mindset-icon">🏗️</div>
+            <p>"Estou construindo minha vida aqui."</p>
+          </div>
+          <div class="mindset-card">
+            <div class="mindset-icon">💵</div>
+            <p>"Não quero depender do Brasil."</p>
+          </div>
+          <div class="mindset-card">
+            <div class="mindset-icon">🛡️</div>
+            <p>"Quero estrutura sólida e segura."</p>
+          </div>
+          <div class="mindset-card">
+            <div class="mindset-icon">📈</div>
+            <p>"Quero investir certo, aqui nos EUA."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMO FUNCIONA ========== -->
+  <section class="how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Simples e transparente</div>
+        <h2>Como funciona o seu plano</h2>
+        <p>Um modelo colaborativo e sem burocracia para você adquirir bens nos EUA</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">📋</div>
+          <h3>Escolha seu plano</h3>
+          <p>Selecione o valor e o tipo de bem que deseja adquirir — automóvel ou imóvel — e simule sua parcela mensal.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">🤝</div>
+          <h3>Entre no clube</h3>
+          <p>Você passa a fazer parte de um grupo colaborativo de pessoas com o mesmo objetivo. Todos contribuem mensalmente.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">🏆</div>
+          <h3>Receba seu crédito</h3>
+          <p>Através de sorteios e lances, membros são contemplados mensalmente com o crédito para adquirir seu bem.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-icon">🏠</div>
+          <h3>Patrimônio em dólar</h3>
+          <p>Seu bem é adquirido nos EUA, com alienação fiduciária formal, dentro do sistema jurídico americano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEGURANÇA E ESTRUTURA ========== -->
+  <section class="security-section" id="seguranca">
+    <div class="container">
+      <div class="security-inner">
+        <div class="security-content">
+          <div class="section-tag">Estrutura jurídica americana</div>
+          <h2>Segurança que você<br /><span class="highlight">pode confiar.</span></h2>
+          <p>
+            Diferente de consórcios tradicionais brasileiros, a Savings.club opera com toda a estrutura 
+            jurídica e regulatória dos Estados Unidos. Isso significa mais proteção para você e para o seu patrimônio.
+          </p>
+          <div class="security-list">
+            <div class="security-item">
+              <div class="security-icon">💵</div>
+              <div>
+                <strong>Pagamentos realizados em dólar</strong>
+                <p>Toda a operação é em USD, sem exposição ao câmbio ou instabilidade do real.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-icon">⚖️</div>
+              <div>
+                <strong>Estrutura jurídica formal nos EUA</strong>
+                <p>Operação regulamentada e amparada pelo sistema legal americano.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-icon">📜</div>
+              <div>
+                <strong>Alienação fiduciária em bens nos EUA</strong>
+                <p>Averbação formal do bem adquirido, com toda a segurança documental americana.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-icon">🏛️</div>
+              <div>
+                <strong>Sistema sólido utilizado há décadas</strong>
+                <p>Modelo de consórcio com décadas de história, adaptado para o mercado americano.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="security-visual">
+          <div class="security-card-big">
+            <div class="flag-badge">🇺🇸</div>
+            <h3>Seu patrimônio,<br />ancorado nos EUA</h3>
+            <div class="security-stats">
+              <div class="stat">
+                <span class="stat-number">0%</span>
+                <span class="stat-label">Juros (APR)</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">$0</span>
+                <span class="stat-label">Entrada</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Em dólar</span>
+              </div>
+            </div>
+            <div class="security-seal">
+              <span>✓ Estrutura jurídica americana</span>
+              <span>✓ Sem análise de crédito</span>
+              <span>✓ Sem SSN obrigatório</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DIFERENCIAIS ========== -->
+  <section class="differentials" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Por que escolher a Savings.club</div>
+        <h2>Diferente de tudo que você<br />já viu no Brasil</h2>
+      </div>
+      <div class="comparison-table">
+        <div class="comparison-header">
+          <div class="comp-col comp-col-feature">Característica</div>
+          <div class="comp-col comp-col-brazil">Consórcio Brasileiro</div>
+          <div class="comp-col comp-col-savings">Savings.club 🇺🇸</div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Moeda de pagamento</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Real (BRL)</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Dólar (USD) ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Lastro patrimonial</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Brasil</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Estados Unidos ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Taxa de juros</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Até 20% ao ano</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">0% APR ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Entrada obrigatória</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Sim</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Não ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Análise de crédito</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Obrigatória</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Opcional ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">SSN / CPF</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Obrigatório</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Não obrigatório ✓</span></div>
+        </div>
+        <div class="comparison-row">
+          <div class="comp-col comp-col-feature">Taxas ocultas</div>
+          <div class="comp-col comp-col-brazil"><span class="comp-no">Frequentes</span></div>
+          <div class="comp-col comp-col-savings"><span class="comp-yes">Zero ✓</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Quem já confia</div>
+        <h2>Pessoas reais, resultados reais</h2>
+        <div class="rating-row">
+          <div class="stars">★★★★★</div>
+          <span><strong>4.5</strong> de 5 estrelas</span>
+        </div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">JW</div>
+            <div>
+              <strong>James Williams</strong>
+              <div class="stars-small">★★★★★</div>
+            </div>
+          </div>
+          <h4>Comprei sem pagar juros altos</h4>
+          <p>"Vi na Savings.club uma chance real de comprar uma Truck sem pagar juros. Com certeza recomendaria para meus amigos e família."</p>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="testimonial-header">
+            <div class="avatar">MG</div>
+            <div>
+              <strong>Mary Garcia</strong>
+              <div class="stars-small">★★★★★</div>
+            </div>
+          </div>
+          <h4>Transformei meu sonho em realidade</h4>
+          <p>"Acredito que nunca devemos desistir. Queria e consegui outro carro logo no início do meu clube. Agora acredito que não devemos desistir dos nossos sonhos."</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">JS</div>
+            <div>
+              <strong>John Smith</strong>
+              <div class="stars-small">★★★★★</div>
+            </div>
+          </div>
+          <h4>Rápido e acessível</h4>
+          <p>"Fiquei surpreso que recebi meu voucher de crédito no terceiro mês. Consegui meu carro novo rapidamente com um plano de pagamento acessível, sem todas aquelas taxas e juros."</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">KC</div>
+            <div>
+              <strong>Katy Couto</strong>
+              <div class="stars-small">★★★★★</div>
+            </div>
+          </div>
+          <h4>Realizou meu sonho</h4>
+          <p>"Minha experiência foi incrível. Tinha o sonho de comprar um carro novo, e a Savings.club me ajudou a realizar esse sonho. Foi acima de todas as minhas expectativas."</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">QS</div>
+            <div>
+              <strong>Queila Silva</strong>
+              <div class="stars-small">★★★★★</div>
+            </div>
+          </div>
+          <h4>Planejando para pagar menos</h4>
+          <p>"Estamos felizes e gratos pela ajuda da Savings.club para planejar e trocar nosso carro por um modelo novo com parcelas mensais menores."</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">RM</div>
+            <div>
+              <strong>Roberto Mendes</strong>
+              <div class="stars-small">★★★★☆</div>
+            </div>
+          </div>
+          <h4>Patrimônio construído nos EUA</h4>
+          <p>"Como imigrante, sempre quis construir patrimônio aqui nos EUA. A Savings.club foi a solução que eu precisava — tudo em dólar, sem burocracia brasileira."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Transforme seus dólares mensais<br />em <span class="highlight">patrimônio real.</span></h2>
+          <p>Sem juros abusivos. Sem depender de crédito. 100% em dólar, nos EUA.</p>
+          <div class="cta-features">
+            <span>✓ Sem entrada</span>
+            <span>✓ 0% APR</span>
+            <span>✓ Sem SSN obrigatório</span>
+            <span>✓ Sem análise de crédito</span>
+          </div>
+        </div>
+        <div class="cta-action">
+          <a href="#simulador" class="btn btn-primary btn-xl">Simular meu plano agora</a>
+          <p class="cta-note">Gratuito · Sem compromisso · Resultado em segundos</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Dúvidas frequentes</div>
+        <h2>Perguntas e Respostas</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Qualquer pessoa pode participar da Savings.club?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! A Savings.club foi criada para ser acessível a todos. Não exigimos SSN (Social Security Number) de forma obrigatória, nem realizamos análise de crédito compulsória. Qualquer brasileiro que vive nos EUA pode participar, independentemente do seu histórico de crédito.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>O que é EAPR e como é diferente do APR tradicional?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>O EAPR (Equivalent Annual Percentage Rate) é a taxa equivalente anual que representa o custo real do seu plano. Diferente do APR tradicional de financiamentos bancários — que pode chegar a 20% ao ano — na Savings.club o EAPR é 0%, pois não há cobrança de juros. Você paga apenas o valor do bem, dividido em parcelas mensais.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Por que a Savings.club é mais barata que um financiamento tradicional?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Porque o modelo da Savings.club é colaborativo — um grupo de pessoas contribui mensalmente e, a cada mês, um ou mais membros são contemplados com o crédito para adquirir seu bem. Não há banco intermediário cobrando juros, sem taxas de originação e sem taxas ocultas. Você paga exatamente o valor do bem.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Quando vou receber meu bem?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Os membros são contemplados mensalmente por sorteio ou lance. Alguns membros recebem o crédito nos primeiros meses — como aconteceu com John Smith, que foi contemplado no terceiro mês. Todos os membros são contemplados antes do encerramento do clube, garantindo que você receberá seu bem.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Preciso ter SSN para participar?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não. O SSN é solicitado apenas de forma opcional, caso você queira que realizemos uma análise de crédito para potencialmente melhorar suas condições. Você pode participar plenamente do clube sem fornecer seu Social Security Number.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Posso adquirir imóveis além de automóveis?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! A Savings.club oferece planos tanto para automóveis quanto para imóveis (mortgage). Você pode simular os dois tipos de plano diretamente no simulador acima e escolher o que melhor se encaixa no seu objetivo patrimonial.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo logo-white">
+            savings.cl<span class="logo-dot">●</span>b
+          </a>
+          <p>Plano estruturado de formação de patrimônio em dólar, com segurança nos EUA.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>O Produto</h4>
+            <a href="#">Savings.club</a>
+            <a href="#">Founder Club</a>
+            <a href="#">Como funciona</a>
+            <a href="#">Calculadora</a>
+          </div>
+          <div class="footer-col">
+            <h4>Suporte</h4>
+            <a href="#">Fale conosco</a>
+            <a href="#">FAQ</a>
+            <a href="#">Blog</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="#">Termos de uso</a>
+            <a href="#">Política de privacidade</a>
+            <a href="#">Informações oficiais</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2025 Saving's Club. All Rights Reserved.</p>
+        <p>Parceiro oficial Savings.club · Operando nos Estados Unidos</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLOAT ========== -->
+  <a href="https://wa.me/15551234567?text=Olá!%20Tenho%20interesse%20em%20saber%20mais%20sobre%20a%20Savings.club" 
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
